@@ -1,3 +1,5 @@
+![hubLOCKS](capa-hublocks-animado.gif)
+
 # hubLOCKS
 
 [Português](README.pt-BR.md)
