@@ -1,4 +1,4 @@
-![hubLOCKS](capa-hublocks-animado.gif)
+![hubLOCKS](capa-hublocks-grande.gif)
 
 # hubLOCKS
 
